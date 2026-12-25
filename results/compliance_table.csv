@@ -1,0 +1,9 @@
+Requirement,Measure,Value,Target
+ENF1,Classifier macro-F1 on test,0.869,>= 0.95
+ENF1,Detector AP50 on test (YOLOv8n),0.991,>= 0.85
+ENF1,System recall: found AND named,0.964,>= 0.80
+ENF2,"Speed (ms per image, full system)",14.3,<= 50
+ENF3,"Model size (detector + classifier, MB)",9.1,<= 20
+ENF4,Recall on small signs (< 32 px),0.938,>= 0.70
+ENF5,Test set used only for the final evaluation,yes,yes
+ENF6,"Seed, versions, splits and weights saved",yes,yes

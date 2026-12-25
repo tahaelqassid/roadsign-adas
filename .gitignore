@@ -1,0 +1,21 @@
+cat > .gitignore << 'EOF'
+# big model files (too large for GitHub)
+frcnn.pt
+resnet18.pt
+*.zip
+
+# datasets
+data/
+*.ppm
+
+# personal files (speaker notes)
+RoadSign_speaker_script.pdf
+RoadSign_notebook_script.pdf
+
+# system / Python
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+venv/
+.venv/
+EOF

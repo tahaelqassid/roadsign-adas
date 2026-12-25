@@ -1,0 +1,54 @@
+{
+  "number_of_signs": 4,
+  "signs": [
+    {
+      "box": [
+        411.4,
+        439.0,
+        436.9,
+        465.2
+      ],
+      "class_id": 8,
+      "class_name": "Speed limit 120",
+      "detection_score": 0.906,
+      "class_score": 0.763
+    },
+    {
+      "box": [
+        956.8,
+        440.3,
+        982.4,
+        465.7
+      ],
+      "class_id": 8,
+      "class_name": "Speed limit 120",
+      "detection_score": 0.886,
+      "class_score": 0.861
+    },
+    {
+      "box": [
+        410.9,
+        464.5,
+        437.2,
+        491.1
+      ],
+      "class_id": 10,
+      "class_name": "No passing >3.5t",
+      "detection_score": 0.878,
+      "class_score": 1.0
+    },
+    {
+      "box": [
+        957.1,
+        464.4,
+        983.0,
+        490.2
+      ],
+      "class_id": 10,
+      "class_name": "No passing >3.5t",
+      "detection_score": 0.854,
+      "class_score": 1.0
+    }
+  ],
+  "time_ms": 33.7
+}
